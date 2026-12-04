@@ -10,11 +10,12 @@
 
 ### 🛠 Tech stack
 
-<img height="47" src="https://skillicons.dev/icons?i=html,css,js,ts,py,cpp,php&perline=7" alt="languages" /><br>
-<img height="47" src="https://skillicons.dev/icons?i=cs,react,nextjs,tailwind,bootstrap,threejs,nodejs&perline=7" alt="frontend" /><br>
-<img height="47" src="https://skillicons.dev/icons?i=express,laravel,dotnet,mysql,postgres,azure,aws&perline=7" alt="backend and cloud" /><br>
-<img height="47" src="https://skillicons.dev/icons?i=gcp,docker,firebase,githubactions,git,github,postman&perline=7" alt="cloud and tools" /><br>
-<img height="47" src="https://skillicons.dev/icons?i=vscode,androidstudio,figma,ps&perline=7" alt="tools and design" /><img width="47" height="47" hspace="5" src="./icons2.svg#d0" alt="Picsart" /><img width="47" height="47" hspace="5" src="./icons2.svg#d1" alt="Lightroom" /><img width="47" height="47" hspace="5" src="./icons2.svg#d2" alt="Canva" />
+<b>Languages</b><br><img src="./stack.svg#s0" width="389" height="46" alt="Languages" /><br><br>
+<b>Frontend</b><br><img src="./stack.svg#s1" width="389" height="46" alt="Frontend" /><br><br>
+<b>Backend &amp; DB</b><br><img src="./stack.svg#s2" width="389" height="46" alt="Backend &amp; DB" /><br><br>
+<b>Design</b><br><img src="./stack.svg#s3" width="389" height="46" alt="Design" /><br><br>
+<b>Cloud &amp; DevOps</b><br><img src="./stack.svg#s4" width="389" height="46" alt="Cloud &amp; DevOps" /><br><br>
+<b>Tools</b><br><img src="./stack.svg#s5" width="389" height="46" alt="Tools" /><br>
 
 </td>
 <td valign="top" width="50%">
