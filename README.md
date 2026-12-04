@@ -18,7 +18,7 @@
 
 <p align="left">
   <a href="https://hamouda.app/"><img src="https://img.shields.io/badge/-Portfolio-8A2BE2?style=for-the-badge&logo=googlechrome&logoColor=white" height="32" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/abdelrahman-hamouda-a3b609328/"><img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" height="32" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/abdelrahman-hamouda-a3b609328/"><img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3QgeD0iMiIgeT0iMiIgd2lkdGg9IjIwIiBoZWlnaHQ9IjIwIiByeD0iMyIgZmlsbD0iI2ZmZiIvPjxwYXRoIGZpbGw9IiMwMDc3QjUiIGQ9Ik02LjEgOS42aDIuNlYxOEg2LjF6TTcuNCA1LjZhMS41IDEuNSAwIDExMCAzIDEuNSAxLjUgMCAwMTAtM3pNMTAuMyA5LjZoMi41djEuMmMuNC0uNyAxLjMtMS40IDIuNi0xLjQgMi43IDAgMy4yIDEuOCAzLjIgNFYxOGgtMi42di00YzAtMSAwLTIuMi0xLjQtMi4ycy0xLjYgMS0xLjYgMi4xMDBWMThoLTIuN3oiLz48L3N2Zz4%3D" height="32" alt="LinkedIn" /></a>
   <a href="https://youtube.com/@hamouda_100"><img src="https://img.shields.io/badge/-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" height="32" alt="YouTube" /></a>
   <a href="https://discord.com/channels/1337915857350688768/1337915858604916740"><img src="https://img.shields.io/badge/-Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" height="32" alt="Discord" /></a>
   <a href="https://www.instagram.com/hamouda_1000/"><img src="https://img.shields.io/badge/-Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" height="32" alt="Instagram" /></a>
