@@ -1,4 +1,4 @@
-<div align="center"><img src="./banner.svg" width="100%" alt="animated banner" /></div>
+<div align="center"><img src="./banner.svg?v=2" width="100%" alt="animated banner" /></div>
 
 <h2 align="left">Welcome to ABDELRAHMAN HAMOUDA's profile 👋</h2>
 
@@ -41,7 +41,13 @@
 </p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/Client%20Websites-30%2B-6a3fc4?style=for-the-badge" height="28" alt="30+ client websites" />
+  <img src="https://img.shields.io/badge/Certificates-26-2b8aa6?style=for-the-badge" height="28" alt="26 certificates" />
+  <img src="https://img.shields.io/badge/Public%20Repos-140-3848c9?style=for-the-badge&logo=github&logoColor=white" height="28" alt="140 public repos" />
+</p>
+
+<p align="center">
   <img src="https://komarev.com/ghpvc/?username=hamouda-10&base=1398&label=Profile+views&style=for-the-badge&color=blueviolet" alt="profile views" />
 </p>
 
-<div align="center"><img src="./banner.svg" width="100%" alt="animated banner" /></div>
+<div align="center"><img src="./banner.svg?v=2" width="100%" alt="animated banner" /></div>
