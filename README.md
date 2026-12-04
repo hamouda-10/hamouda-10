@@ -4,9 +4,9 @@
 
 <p align="left"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=A78BFA&width=560&height=30&lines=Full-Stack+Web+Developer;UI%2FUX+Designer;React+%7C+Node.js+%7C+Laravel+%7C+.NET" alt="typing role" /><br>🔴 Full-Stack Web Developer &amp; UI/UX Designer, 30+ real client websites delivered .<br>⚪ Computer Science student at Modern Academy in Maadi, building with React, TypeScript, Node.js, Laravel and .NET .</p>
 
-<table>
+<table width="100%">
 <tr>
-<td valign="top" width="285">
+<td valign="top" width="50%">
 
 ### 🛠 Tech stack
 
@@ -18,7 +18,7 @@
 <b>Tools</b><br><img height="28" src="https://skillicons.dev/icons?i=git,github,postman,vscode,androidstudio&perline=10" alt="tools" align="absmiddle" />
 
 </td>
-<td valign="top">
+<td valign="top" width="50%">
 
 ### 🚀 Projects
 
