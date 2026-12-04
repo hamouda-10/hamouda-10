@@ -31,18 +31,14 @@
 
 ### 📊 GitHub stats
 
-<table>
-<tr>
-<td valign="middle">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=hamouda-10&theme=dracula" height="170" alt="profile details" /><br>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=hamouda-10&theme=dracula" height="170" alt="profile details" />
+  <img height="170" src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExMjVtYTlxdnQ5dmlscm0waDF1OWZsZWhtd2VneWk2czBkMGNsd2c2MyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/Dt9yA9hBoyXLxFKHyZ/giphy.gif" alt="Google Cloud DevOps award winner" />
+</p>
+<p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=hamouda-10&theme=dracula" height="170" alt="top languages" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=hamouda-10&theme=dracula&hide_border=true" height="170" alt="contribution streak" />
-</td>
-<td valign="middle" align="center">
-  <img height="170" src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExMjVtYTlxdnQ5dmlscm0waDF1OWZsZWhtd2VneWk2czBkMGNsd2c2MyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/Dt9yA9hBoyXLxFKHyZ/giphy.gif" alt="Google Cloud DevOps award winner" />
-</td>
-</tr>
-</table>
+</p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=hamouda-10&base=1398&label=Profile+views&style=for-the-badge&color=blueviolet" alt="profile views" />
