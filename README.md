@@ -6,7 +6,7 @@
 
 <table>
 <tr>
-<td valign="top">
+<td valign="top" width="400">
 
 ### 🛠 Tech stack
 
