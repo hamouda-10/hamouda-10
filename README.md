@@ -1,3 +1,5 @@
+<div align="center"><img src="./banner-slim.svg" width="100%" alt="animated banner" /></div>
+
 <h2 align="left">Welcome to ABDELRAHMAN HAMOUDA's profile 👋</h2>
 
 <p align="left"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=A78BFA&width=560&lines=Full-Stack+Web+Developer;UI%2FUX+Designer;React+%7C+Node.js+%7C+Laravel+%7C+.NET" alt="typing role" /></p>
