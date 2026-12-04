@@ -1,4 +1,4 @@
-<div align="center"><img src="./banner.svg?v=2" width="100%" alt="animated banner" /></div>
+<div align="center"><img src="./banner-calm.svg" width="100%" alt="animated banner" /></div>
 
 <h2 align="left">Welcome to ABDELRAHMAN HAMOUDA's profile 👋</h2>
 
@@ -50,4 +50,4 @@
   <img src="https://komarev.com/ghpvc/?username=hamouda-10&base=1398&label=Profile+views&style=for-the-badge&color=blueviolet" alt="profile views" />
 </p>
 
-<div align="center"><img src="./banner.svg?v=2" width="100%" alt="animated banner" /></div>
+<div align="center"><img src="./banner-calm.svg" width="100%" alt="animated banner" /></div>
