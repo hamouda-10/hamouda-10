@@ -4,20 +4,10 @@
 
 ### 🛠 Tech stack
 
-**Languages**<br>
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,py,cpp,php,cs&perline=8" alt="languages" />
-
-**Frontend**<br>
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,bootstrap,threejs&perline=8" alt="frontend" />
-
-**Backend & Databases**<br>
-<img src="https://skillicons.dev/icons?i=nodejs,express,laravel,dotnet,mysql,postgres&perline=8" alt="backend and databases" />
-
-**Design**<br>
-<img src="https://skillicons.dev/icons?i=figma,ps&perline=8" alt="design" />
-
-**Tools**<br>
-<img src="https://skillicons.dev/icons?i=git,github,postman,vscode,androidstudio&perline=8" alt="tools" />
+<p align="left">
+<b>Languages</b>&nbsp;<img height="32" src="https://skillicons.dev/icons?i=html,css,js,ts,py,cpp,php,cs&perline=10" alt="languages" align="absmiddle" />&emsp;&emsp;<b>Frontend</b>&nbsp;<img height="32" src="https://skillicons.dev/icons?i=react,nextjs,tailwind,bootstrap,threejs&perline=10" alt="frontend" align="absmiddle" /><br><br>
+<b>Backend &amp; DB</b>&nbsp;<img height="32" src="https://skillicons.dev/icons?i=nodejs,express,laravel,dotnet,mysql,postgres&perline=10" alt="backend and databases" align="absmiddle" />&emsp;&emsp;<b>Design</b>&nbsp;<img height="32" src="https://skillicons.dev/icons?i=figma,ps&perline=10" alt="design" align="absmiddle" />&emsp;&emsp;<b>Tools</b>&nbsp;<img height="32" src="https://skillicons.dev/icons?i=git,github,postman,vscode,androidstudio&perline=10" alt="tools" align="absmiddle" />
+</p>
 
 ### 🔗 Find me
 
@@ -47,5 +37,5 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=hamouda-10&base=1401&label=Profile+views&style=for-the-badge&color=blueviolet" alt="profile views" />
+  <img src="https://komarev.com/ghpvc/?username=hamouda-10&base=1398&label=Profile+views&style=for-the-badge&color=blueviolet" alt="profile views" />
 </p>
