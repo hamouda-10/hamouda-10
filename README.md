@@ -2,7 +2,7 @@
 
 <h2 align="left">Welcome to ABDELRAHMAN HAMOUDA's profile 👋</h2>
 
-<p align="left"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=A78BFA&width=560&height=30&lines=Full-Stack+Web+Developer;UI%2FUX+Designer;React+%7C+Node.js+%7C+Laravel+%7C+.NET" alt="typing role" /><br>🔴 Full-Stack Web Developer &amp; UI/UX Designer, 30+ real client websites delivered .<br>⚪ Computer Science student at Modern Academy in Maadi, building with React, TypeScript, Node.js, Laravel and .NET .</p>
+<p align="left"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=A78BFA&width=560&height=30&lines=Full-Stack+Web+Developer;UI%2FUX+Designer;React+%7C+Node.js+%7C+Laravel+%7C+.NET" alt="typing role" /><br>1️⃣Full-Stack Web Developer &amp; UI/UX Designer, 30+ real client websites delivered .<br>2️⃣Computer Science student at Modern Academy in Maadi, building with React, TypeScript, Node.js, Laravel and .NET .</p>
 
 <table>
 <tr>
