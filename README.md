@@ -10,12 +10,11 @@
 
 ### 🛠 Tech stack
 
-<b>Languages</b><br><img height="28" src="https://skillicons.dev/icons?i=html,css,js,ts,py,cpp,php,cs&perline=10" alt="languages" align="absmiddle" /><br><br>
-<b>Frontend</b><br><img height="28" src="https://skillicons.dev/icons?i=react,nextjs,tailwind,bootstrap,threejs&perline=10" alt="frontend" align="absmiddle" /><br><br>
-<b>Backend &amp; DB</b><br><img height="28" src="https://skillicons.dev/icons?i=nodejs,express,laravel,dotnet,mysql,postgres&perline=10" alt="backend" align="absmiddle" /><br><br>
-<b>Design</b><br><img height="28" src="https://skillicons.dev/icons?i=figma,ps&perline=10" alt="design" align="absmiddle" /><img height="28" src="./icons2.svg#d0" alt="Picsart" align="absmiddle" /><img height="28" src="./icons2.svg#d1" alt="Lightroom" align="absmiddle" /><img height="28" src="./icons2.svg#d2" alt="Canva" align="absmiddle" /><br><br>
-<b>Cloud &amp; DevOps</b><br><img height="28" src="https://skillicons.dev/icons?i=azure,aws,gcp,docker,firebase,githubactions&perline=10" alt="cloud" align="absmiddle" /><br><br>
-<b>Tools</b><br><img height="28" src="https://skillicons.dev/icons?i=git,github,postman,vscode,androidstudio&perline=10" alt="tools" align="absmiddle" />
+<img height="46" src="https://skillicons.dev/icons?i=html,css,js,ts,py,cpp,php&perline=7" alt="languages" /><br>
+<img height="46" src="https://skillicons.dev/icons?i=cs,react,nextjs,tailwind,bootstrap,threejs,nodejs&perline=7" alt="frontend" /><br>
+<img height="46" src="https://skillicons.dev/icons?i=express,laravel,dotnet,mysql,postgres,azure,aws&perline=7" alt="backend and cloud" /><br>
+<img height="46" src="https://skillicons.dev/icons?i=gcp,docker,firebase,githubactions,git,github,postman&perline=7" alt="cloud and tools" /><br>
+<img height="46" src="https://skillicons.dev/icons?i=vscode,androidstudio,figma,ps&perline=7" alt="tools and design" /><img height="46" hspace="5" src="./icons2.svg#d0" alt="Picsart" /><img height="46" hspace="5" src="./icons2.svg#d1" alt="Lightroom" /><img height="46" hspace="5" src="./icons2.svg#d2" alt="Canva" />
 
 </td>
 <td valign="top" width="50%">
