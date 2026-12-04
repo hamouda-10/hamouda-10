@@ -2,10 +2,6 @@
 
 <p align="left">🔴 Software Engineer | Frontend Developer / UI,UX Designer .<br><br>⚪ I Am A Computer Science Student At Modern Academy In Maadi .<br><br>⚫ Computer Science Student | Software Engineer & Designer | Interested in UI/UX & Web Development .</p>
 
-<img align="right" height="250" src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExMjVtYTlxdnQ5dmlscm0waDF1OWZsZWhtd2VneWk2czBkMGNsd2c2MyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/Dt9yA9hBoyXLxFKHyZ/giphy.gif" alt="Google Cloud DevOps award winner" />
-
-<br clear="both">
-
 ### 🛠 Tech stack
 
 **Languages**<br>
@@ -47,5 +43,9 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=hamouda-10&base=1409&label=Profile+views&style=for-the-badge&color=blueviolet" alt="profile views" />
+  <img height="170" src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExMjVtYTlxdnQ5dmlscm0waDF1OWZsZWhtd2VneWk2czBkMGNsd2c2MyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/Dt9yA9hBoyXLxFKHyZ/giphy.gif" alt="Google Cloud DevOps award winner" />
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=hamouda-10&base=1401&label=Profile+views&style=for-the-badge&color=blueviolet" alt="profile views" />
 </p>
