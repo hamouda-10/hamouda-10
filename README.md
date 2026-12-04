@@ -1,4 +1,4 @@
-<div align="center"><img src="./banner-calm.svg" width="100%" alt="animated banner" /></div>
+<div align="center"><img src="./banner-slim.svg" width="100%" alt="animated banner" /></div>
 
 <h2 align="left">Welcome to ABDELRAHMAN HAMOUDA's profile 👋</h2>
 
@@ -13,6 +13,19 @@
 <b>Backend &amp; DB</b>&nbsp;<img height="32" src="https://skillicons.dev/icons?i=nodejs,express,laravel,dotnet,mysql,postgres&perline=10" alt="backend and databases" align="absmiddle" />&emsp;&emsp;<b>Design</b>&nbsp;<img height="32" src="https://skillicons.dev/icons?i=figma,ps&perline=10" alt="design" align="absmiddle" /><br><br>
 <b>Cloud &amp; DevOps</b>&nbsp;<img height="32" src="https://skillicons.dev/icons?i=azure,aws,gcp,docker,firebase,githubactions&perline=10" alt="cloud and devops" align="absmiddle" />&emsp;&emsp;<b>Tools</b>&nbsp;<img height="32" src="https://skillicons.dev/icons?i=git,github,postman,vscode,androidstudio&perline=10" alt="tools" align="absmiddle" />
 </p>
+
+### 🚀 Featured projects
+
+<table>
+<tr>
+<td width="50%"><b><a href="https://project-graduation.ai.studio/">MeetMind AI</a></b><br>Records meetings and lectures, then generates summaries, action items, quizzes, flashcards and mind maps. Built with React and TypeScript.</td>
+<td width="50%"><b><a href="https://hamouda-10.github.io/ESTEKRAR-RE/index.html">Estekrar Real Estate</a></b><br>Real estate website. Built with HTML, CSS and JavaScript.</td>
+</tr>
+<tr>
+<td width="50%"><b><a href="https://ketaby.ai.studio/">Ketaby</a></b><br>Interactive 3D Arabic library with 24 readable books and realistic page turning. Built with React, TypeScript and Tailwind.</td>
+<td width="50%"><b><a href="https://white-honey.ai.studio">White Honey</a></b><br>Online store for natural white honey, gift boxes and beekeeping products. Built with React and Tailwind.</td>
+</tr>
+</table>
 
 ### 🔗 Find me
 
@@ -49,5 +62,3 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=hamouda-10&base=1398&label=Profile+views&style=for-the-badge&color=blueviolet" alt="profile views" />
 </p>
-
-<div align="center"><img src="./banner-calm.svg" width="100%" alt="animated banner" /></div>
