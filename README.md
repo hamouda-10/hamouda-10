@@ -10,12 +10,12 @@
 
 ### 🛠 Tech stack
 
-<b>Languages</b><br><img src="./stack.svg#s0" width="389" height="46" alt="Languages" /><br><br>
-<b>Frontend</b><br><img src="./stack.svg#s1" width="389" height="46" alt="Frontend" /><br><br>
-<b>Backend &amp; DB</b><br><img src="./stack.svg#s2" width="389" height="46" alt="Backend &amp; DB" /><br><br>
-<b>Design</b><br><img src="./stack.svg#s3" width="389" height="46" alt="Design" /><br><br>
-<b>Cloud &amp; DevOps</b><br><img src="./stack.svg#s4" width="389" height="46" alt="Cloud &amp; DevOps" /><br><br>
-<b>Tools</b><br><img src="./stack.svg#s5" width="389" height="46" alt="Tools" /><br>
+<b>Languages</b><br><img src="./stack.svg#s0" width="389" height="42" alt="Languages" /><br>
+<b>Frontend</b><br><img src="./stack.svg#s1" width="389" height="42" alt="Frontend" /><br>
+<b>Backend &amp; DB</b><br><img src="./stack.svg#s2" width="389" height="42" alt="Backend &amp; DB" /><br>
+<b>Design</b><br><img src="./stack.svg#s3" width="389" height="42" alt="Design" /><br>
+<b>Cloud &amp; DevOps</b><br><img src="./stack.svg#s4" width="389" height="42" alt="Cloud &amp; DevOps" /><br>
+<b>Tools</b><br><img src="./stack.svg#s5" width="389" height="42" alt="Tools" /><br>
 
 </td>
 <td valign="top" width="50%">
