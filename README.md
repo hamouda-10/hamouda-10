@@ -16,98 +16,42 @@
   <img width="10" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="50" alt="css3 logo"  />
   <img width="10" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="50" alt="javascript logo"  />
-  <img width="10" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="50" alt="python logo"  />
-  <img width="10" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="50" alt="cplusplus logo"  />
-  <img width="10" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="50" alt="php logo"  />
-  <img width="10" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="50" alt="react logo"  />
-  <img width="10" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="50" alt="nextjs logo"  />
-  <img width="10" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="50" alt="nodejs logo"  />
-  <img width="10" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="50" alt="vscode logo"  />
-  <img width="10" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-original.svg" height="50" alt="android logo"  />
-  <img width="10" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" height="50" alt="linkedin logo"  />
-  <img width="10" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/photoshop/photoshop-plain.svg" height="50" alt="photoshop logo"  />
-  <img width="10" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/canva/canva-original.svg" height="50" alt="canva logo"  />
-</div>
-
-###
-
-<div align="left">
-  <a href="https://www.linkedin.com/in/abdo-hamouda-a3b609328/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="39" alt="linkedin logo"  />
-  </a>
-  <a href="https://www.youtube.com/@abdohamouda1042" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Youtube&logo=youtube&label=&color=FF0000&logoColor=white&labelColor=&style=for-the-badge" height="39" alt="youtube logo"  />
-  </a>
-  <a href="https://discord.com/channels/1337915857350688768/1337915858604916740" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="39" alt="discord logo"  />
-  </a>
-  <a href="https://www.instagram.com/hamouda_1000/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="39" alt="instagram logo"  />
-  </a>
-  <a href="https://www.facebook.com/abdelrahman.hamouda.18?locale=ar_AR" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Facebook&logo=facebook&label=&color=1877F2&logoColor=white&labelColor=&style=for-the-badge" height="39" alt="facebook logo"  />
-  </a>
-  <a href="https://wa.me/+201201898518" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Whatsapp&logo=whatsapp&label=&color=25D366&logoColor=white&labelColor=&style=for-the-badge" height="39" alt="whatsapp logo"  />
-  </a>
-  <a href="https://t.me/+201201898518" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Telegram&logo=telegram&label=&color=2CA5E0&logoColor=white&labelColor=&style=for-the-badge" height="39" alt="telegram logo"  />
-  </a>
-  <a href="https://mail.google.com/mail/u/0/?tab=rm&ogbl#inbox" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="39" alt="gmail logo"  />
-  </a>
-</div>
-
-###
-
-<img align="right" height="250" src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExMjVtYTlxdnQ5dmlscm0waDF1OWZsZWhtd2VneWk2czBkMGNsd2c2MyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/Dt9yA9hBoyXLxFKHyZ/giphy.gif"  />
-
-###
 
 <p align="left">🔴 Software Engineer | Frontend Developer / UI,UX Designer .<br><br>⚪ I Am A Computer Science Student At Modern Academy In Maadi .<br><br>⚫ Computer Science Student | Software Engineer & Designer | Interested in UI/UX & Web Development .</p>
 
-###
+<img align="right" height="250" src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExMjVtYTlxdnQ5dmlscm0waDF1OWZsZWhtd2VneWk2czBkMGNsd2c2MyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/Dt9yA9hBoyXLxFKHyZ/giphy.gif" alt="Google Cloud DevOps award winner" />
 
-<div align="left">
-  <a href="https://www.linkedin.com/in/abdo-hamouda-a3b609328/" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="79" height="69" alt="linkedin logo"  />
-  </a>
-  <a href="https://www.youtube.com/@abdohamouda1042" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/youtube/default.svg" width="79" height="69" alt="youtube logo"  />
-  </a>
-  <a href="https://discord.com/channels/1337915857350688768/1337915858604916740" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/discord/default.svg" width="79" height="69" alt="discord logo"  />
-  </a>
-  <a href="https://www.instagram.com/hamouda_1000/" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/instagram/default.svg" width="79" height="69" alt="instagram logo"  />
-  </a>
-  <a href="https://www.facebook.com/abdelrahman.hamouda.18?locale=ar_AR" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/facebook/default.svg" width="79" height="69" alt="facebook logo"  />
-  </a>
-  <a href="https://wa.me/201201898518" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/whatsapp/default.svg" width="79" height="69" alt="whatsapp logo"  />
-  </a>
-  <a href="https://t.me/+201201898518" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/telegram/default.svg" width="79" height="69" alt="telegram logo"  />
-  </a>
-</div>
+<br clear="both">
 
-###
+### 🛠 Tech stack
 
-<div align="center">
-  <img src="https://profile-counter.glitch.me/hamouda-10/count.svg?"  />
-</div>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,py,cpp,php,react,nextjs,nodejs,vscode,androidstudio,ps,canva&perline=13" alt="tech stack" />
+</p>
 
-###
+### 🔗 Find me
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/abdo-hamouda-a3b609328/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" height="32" alt="LinkedIn" /></a>
+  <a href="https://www.youtube.com/@abdohamouda1042" target="_blank"><img src="https://img.shields.io/badge/-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" height="32" alt="YouTube" /></a>
+  <a href="https://discord.com/channels/1337915857350688768/1337915858604916740" target="_blank"><img src="https://img.shields.io/badge/-Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" height="32" alt="Discord" /></a>
+  <a href="https://www.instagram.com/hamouda_1000/" target="_blank"><img src="https://img.shields.io/badge/-Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" height="32" alt="Instagram" /></a>
+  <a href="https://www.facebook.com/abdelrahman.hamouda.18?locale=ar_AR" target="_blank"><img src="https://img.shields.io/badge/-Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" height="32" alt="Facebook" /></a>
+  <a href="https://wa.me/201201898518" target="_blank"><img src="https://img.shields.io/badge/-WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" height="32" alt="WhatsApp" /></a>
+  <a href="https://t.me/+201201898518" target="_blank"><img src="https://img.shields.io/badge/-Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" height="32" alt="Telegram" /></a>
+  <a href="mailto:hamoudaabdo100@gmail.com"><img src="https://img.shields.io/badge/-Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="32" alt="Gmail" /></a>
+</p>
+
+### 📊 GitHub stats
+
+<p align="left">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=hamouda-10&theme=dracula" height="170" alt="profile details" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=hamouda-10&theme=dracula" height="170" alt="top languages" />
+</p>
+<p align="left">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=hamouda-10&theme=dracula&hide_border=true" height="170" alt="contribution streak" />
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=hamouda-10&label=Profile+views&style=for-the-badge&color=blueviolet" alt="profile views" />
+</p>
