@@ -1,10 +1,12 @@
-<div align="center"><img src="./banner-slim.svg" width="100%" alt="animated banner" /></div>
-
 <h2 align="left">Welcome to ABDELRAHMAN HAMOUDA's profile 👋</h2>
 
 <p align="left"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=A78BFA&width=560&lines=Full-Stack+Web+Developer;UI%2FUX+Designer;React+%7C+Node.js+%7C+Laravel+%7C+.NET" alt="typing role" /></p>
 
 <p align="left">🔴 Full-Stack Web Developer &amp; UI/UX Designer, 30+ real client websites delivered .<br><br>⚪ Computer Science student at Modern Academy in Maadi, building with React, TypeScript, Node.js, Laravel and .NET .</p>
+
+<table>
+<tr>
+<td valign="top">
 
 ### 🛠 Tech stack
 
@@ -14,16 +16,19 @@
 <b>Cloud &amp; DevOps</b>&nbsp;<img height="32" src="https://skillicons.dev/icons?i=azure,aws,gcp,docker,firebase,githubactions&perline=10" alt="cloud and devops" align="absmiddle" />&emsp;&emsp;<b>Tools</b>&nbsp;<img height="32" src="https://skillicons.dev/icons?i=git,github,postman,vscode,androidstudio&perline=10" alt="tools" align="absmiddle" />
 </p>
 
+</td>
+<td valign="top">
+
 ### 🚀 Featured projects
 
-<table>
-<tr>
-<td width="50%"><b><a href="https://project-graduation.ai.studio/">MeetMind AI</a></b><br>Records meetings and lectures, then generates summaries, action items, quizzes, flashcards and mind maps. Built with React and TypeScript.</td>
-<td width="50%"><b><a href="https://hamouda-10.github.io/ESTEKRAR-RE/index.html">Estekrar Real Estate</a></b><br>Real estate website. Built with HTML, CSS and JavaScript.</td>
-</tr>
-<tr>
-<td width="50%"><b><a href="https://ketaby.ai.studio/">Ketaby</a></b><br>Interactive 3D Arabic library with 24 readable books and realistic page turning. Built with React, TypeScript and Tailwind.</td>
-<td width="50%"><b><a href="https://white-honey.ai.studio">White Honey</a></b><br>Online store for natural white honey, gift boxes and beekeeping products. Built with React and Tailwind.</td>
+<p align="left">
+<a href="https://project-graduation.ai.studio/"><img src="https://project-graduation.ai.studio/favicon.svg" height="20" align="absmiddle" alt="MeetMind AI" /></a>&nbsp;<a href="https://project-graduation.ai.studio/"><b>MeetMind AI</b></a><br>
+<a href="https://hamouda-10.github.io/ESTEKRAR-RE/index.html"><img src="https://hamouda-10.github.io/ESTEKRAR-RE/img/ico.png" height="20" align="absmiddle" alt="Estekrar" /></a>&nbsp;<a href="https://hamouda-10.github.io/ESTEKRAR-RE/index.html"><b>Estekrar</b></a><br>
+<a href="https://ketaby.ai.studio/"><img src="https://ketaby.ai.studio/favicon.ico" height="20" align="absmiddle" alt="Ketaby" /></a>&nbsp;<a href="https://ketaby.ai.studio/"><b>Ketaby</b></a><br>
+<a href="https://white-honey.ai.studio/"><img src="https://white-honey.ai.studio/favicon.ico" height="20" align="absmiddle" alt="White Honey" /></a>&nbsp;<a href="https://white-honey.ai.studio/"><b>White Honey</b></a><br>
+</p>
+
+</td>
 </tr>
 </table>
 
@@ -62,3 +67,5 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=hamouda-10&base=1398&label=Profile+views&style=for-the-badge&color=blueviolet" alt="profile views" />
 </p>
+
+<div align="center"><img src="./banner-slim.svg" width="100%" alt="animated banner" /></div>
