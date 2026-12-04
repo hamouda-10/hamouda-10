@@ -1,6 +1,6 @@
-<div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=110&section=header&animation=fadeIn" width="100%" alt="header wave" /></div>
+<div align="center"><img src="./banner.svg" width="100%" alt="animated banner" /></div>
 
-<h2 align="left">Hi !👋 My Name is ABDELRAHMAN HAMOUDA .</h2>
+<h2 align="left">Welcome to ABDELRAHMAN HAMOUDA's profile 👋</h2>
 
 <p align="left"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=A78BFA&width=560&lines=Full-Stack+Web+Developer;UI%2FUX+Designer;React+%7C+Node.js+%7C+Laravel+%7C+.NET" alt="typing role" /></p>
 
@@ -48,4 +48,4 @@
   <img src="https://komarev.com/ghpvc/?username=hamouda-10&base=1398&label=Profile+views&style=for-the-badge&color=blueviolet" alt="profile views" />
 </p>
 
-<div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=90&section=footer&animation=fadeIn" width="100%" alt="footer wave" /></div>
+<div align="center"><img src="./banner.svg" width="100%" alt="animated banner" /></div>
