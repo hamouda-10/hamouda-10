@@ -11,9 +11,9 @@
 ### 🛠 Tech stack
 
 <p align="left">
-<b>Languages</b>&nbsp;<img height="32" src="https://skillicons.dev/icons?i=html,css,js,ts,py,cpp,php,cs&perline=10" alt="languages" align="absmiddle" />&emsp;&emsp;<b>Frontend</b>&nbsp;<img height="32" src="https://skillicons.dev/icons?i=react,nextjs,tailwind,bootstrap,threejs&perline=10" alt="frontend" align="absmiddle" /><br><br>
-<b>Backend &amp; DB</b>&nbsp;<img height="32" src="https://skillicons.dev/icons?i=nodejs,express,laravel,dotnet,mysql,postgres&perline=10" alt="backend and databases" align="absmiddle" />&emsp;&emsp;<b>Design</b>&nbsp;<img height="32" src="https://skillicons.dev/icons?i=figma,ps&perline=10" alt="design" align="absmiddle" /><br><br>
-<b>Cloud &amp; DevOps</b>&nbsp;<img height="32" src="https://skillicons.dev/icons?i=azure,aws,gcp,docker,firebase,githubactions&perline=10" alt="cloud and devops" align="absmiddle" />&emsp;&emsp;<b>Tools</b>&nbsp;<img height="32" src="https://skillicons.dev/icons?i=git,github,postman,vscode,androidstudio&perline=10" alt="tools" align="absmiddle" />
+<b>Languages</b>&nbsp;<img height="28" src="https://skillicons.dev/icons?i=html,css,js,ts,py,cpp,php,cs&perline=10" alt="languages" align="absmiddle" />&ensp;<b>Frontend</b>&nbsp;<img height="28" src="https://skillicons.dev/icons?i=react,nextjs,tailwind,bootstrap,threejs&perline=10" alt="frontend" align="absmiddle" /><br><br>
+<b>Backend &amp; DB</b>&nbsp;<img height="28" src="https://skillicons.dev/icons?i=nodejs,express,laravel,dotnet,mysql,postgres&perline=10" alt="backend and databases" align="absmiddle" />&ensp;<b>Design</b>&nbsp;<img height="28" src="https://skillicons.dev/icons?i=figma,ps&perline=10" alt="design" align="absmiddle" /><br><br>
+<b>Cloud &amp; DevOps</b>&nbsp;<img height="28" src="https://skillicons.dev/icons?i=azure,aws,gcp,docker,firebase,githubactions&perline=10" alt="cloud and devops" align="absmiddle" />&ensp;<b>Tools</b>&nbsp;<img height="28" src="https://skillicons.dev/icons?i=git,github,postman,vscode,androidstudio&perline=10" alt="tools" align="absmiddle" />
 </p>
 
 </td>
